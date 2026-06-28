@@ -2,6 +2,7 @@ package de.hanthom.mixin;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.level.Level;
@@ -27,7 +28,7 @@ public abstract class BucketItemMixin implements BucketItemAccessorMixin {
 				args.set(2, pos.relative(hitResult.getDirection()));
 			}
 		} else if (!user.isShiftKeyDown() && (world.getBlockState(hitResult.getBlockPos()).is(BlockTags.SMALL_FLOWERS)
-				|| world.getBlockState(hitResult.getBlockPos()).is(BlockTags.SAPLINGS)
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock().asItem().getDefaultInstance().is(ItemTags.SAPLINGS)
 				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.SHORT_GRASS || world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.BUSH
 				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.DEAD_BUSH || world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.LEAF_LITTER
 				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.FERN
