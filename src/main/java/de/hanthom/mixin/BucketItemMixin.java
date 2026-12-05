@@ -32,7 +32,13 @@ public abstract class BucketItemMixin implements BucketItemAccessorMixin {
 				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.DEAD_BUSH //|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.LEAF_LITTER
 				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.FERN
 				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.PINK_PETALS
-				//|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.WILDFLOWERS
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.RED_MUSHROOM
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.BROWN_MUSHROOM
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.CRIMSON_FUNGUS
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.CRIMSON_ROOTS
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.WARPED_FUNGUS
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.WARPED_ROOTS
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.NETHER_SPROUTS
 		)) {
 			args.set(2, hitResult.getBlockPos());
 		}
