@@ -44,6 +44,7 @@ public abstract class BucketItemMixin implements BucketItemAccessorMixin {
 				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.WARPED_ROOTS
 				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.NETHER_SPROUTS
 				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.CACTUS_FLOWER
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.RED_SHRUB
 		)) {
 			args.set(2, hitResult.getBlockPos());
 		}
