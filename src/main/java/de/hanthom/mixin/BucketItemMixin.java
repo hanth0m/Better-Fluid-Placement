@@ -38,6 +38,13 @@ public abstract class BucketItemMixin {
 				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.GRASS
 				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.DEAD_BUSH
 				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.FERN
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.RED_MUSHROOM
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.BROWN_MUSHROOM
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.CRIMSON_FUNGUS
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.CRIMSON_ROOTS
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.WARPED_FUNGUS
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.WARPED_ROOTS
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.NETHER_SPROUTS
 		)) {
 			args.set(2, hitResult.getBlockPos());
 		}
