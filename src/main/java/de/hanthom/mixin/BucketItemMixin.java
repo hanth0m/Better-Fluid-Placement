@@ -48,6 +48,8 @@ public abstract class BucketItemMixin {
 				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.GRASS
 				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.DEAD_BUSH
 				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.FERN
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.RED_MUSHROOM
+				|| world.getBlockState(hitResult.getBlockPos()).getBlock() == Blocks.BROWN_MUSHROOM
 		)) {
 			args.set(2, hitResult.getBlockPos());
 		}
